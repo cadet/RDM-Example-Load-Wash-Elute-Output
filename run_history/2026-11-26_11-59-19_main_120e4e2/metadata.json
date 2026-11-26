@@ -1,0 +1,14 @@
+{
+  "output_repo_commit_message": "Process example; ",
+  "output_repo_branch": "2026-11-26_11-59-19_main_120e4e2",
+  "output_repo_commit_hash": "9b6dbd6ab3696fe05c12f76dd157c1d006bcf476",
+  "project_repo_branch": "main",
+  "project_repo_commit_hash": "120e4e2906a3cc92f893bbc290fad306a84b8eda",
+  "project_repo_directory_name": "RDM-Example-Load-Wash-Elute",
+  "project_repo_remotes": [
+    "git@github.com:cadet/RDM-Example-Load-Wash-Elute.git"
+  ],
+  "python_sys_args": "['main.py']",
+  "tags": "",
+  "options_hash": "f5ywb884bh4krchb69pytjjbzrranvww"
+}
